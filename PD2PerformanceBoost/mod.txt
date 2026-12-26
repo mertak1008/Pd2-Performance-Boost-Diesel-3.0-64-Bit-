@@ -1,7 +1,7 @@
 {
 	"name": "PD2 Performance Boost",
 	"description": "Client-side 64-bit GPU, CPU & memory FPS optimizer for PAYDAY 2 with in-game Mod Options menu, stealth-safe corpse limits, particle culling, and Potato Mode.",
-	"author": "Antigravity Swarm",
+	"author": "Mertak1008 ",
 	"version": "2.0.0",
 	"blt_version": 2,
 	"hooks": [
