@@ -1,5 +1,12 @@
-#    "Yapay zeka desteğiyle geliştirildi (AI-assisted)"
-# PD2 Performance Boost v2.0 — Payday 2 (64-bit / DX11) Yüksek Performans & Patates Mod Optimizasyonu
+# PD2 Performance Boost v2.0
+
+![Version](https://img.shields.io/badge/version-2.0.0-blue)
+![Game](https://img.shields.io/badge/PAYDAY%202-64--bit%20%2F%20DX11-green)
+![Loader](https://img.shields.io/badge/SuperBLT-v2-orange)
+![License](https://img.shields.io/badge/license-MIT-lightgrey)
+![AI Assisted](https://img.shields.io/badge/development-AI--Assisted-purple)
+
+> **Geliştirme Notu (AI-Assisted):** Bu proje yapay zeka desteğiyle *(AI-assisted)* geliştirilmiştir.
 
 
 En güncel **64-bit PAYDAY 2 (Diesel Engine 3.0 / DirectX 11 / Update 247–249+)** ve **64-bit SuperBLT** için sıfırdan güçlendirilmiş, oyun içi **Mod Options** menülü, çökme korumalı ve hilesiz FPS optimizasyon modudur.
