@@ -153,6 +153,18 @@ Topluluk `crash.txt` kayıtları ve mod yorumları analiz edilerek en sık gör�
 
 ---
 
+6. Geri Bildirim & Hata Bildirimi (Feedback & Bug Reports)
+
+**Modu denedikten sonra karşılaştığınız sonuçları paylaşmak gelişimine çok yardımcı olur! GitHub Issues sekmesinden yeni bir konu açıp şunları ekleyebilirsiniz:
+
+Sisteminiz: Ekran kartı (GPU) ve işlemci (CPU) modeli
+Kullanılan profil: Dengeli / Yüksek Performans / Ultra FPS / Patates Mod / Özel
+FPS değişimi: Önceki ve sonraki ortalama FPS (ör: 45 FPS → 75 FPS)
+Harita / durum: Hangi soygunda (heist) ve ne yaparken oldu (stealth / loud / menü)
+Hata veya çökme varsa: <PAYDAY 2>/mods/logs/ altındaki en güncel log dosyasının veya crash.txt kaydının ilgili bölümü
+
+Feedback in both Turkish and English is welcome via GitHub Issues.
+
 ## Lisans
 
 Bu proje [MIT Lisansı](LICENSE) ile lisanslanmıştır.
