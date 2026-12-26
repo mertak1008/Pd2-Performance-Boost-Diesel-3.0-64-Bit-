@@ -1,0 +1,287 @@
+{
+	"menu_id": "pd2_perf_boost_menu",
+	"parent_menu_id": "blt_options",
+	"title": "pd2_perf_menu_title",
+	"description": "pd2_perf_menu_desc",
+	"back_callback": "cb_pd2_perf_back",
+	"items": [
+		{
+			"type": "toggle",
+			"id": "pd2_perf_item_enabled",
+			"title": "pd2_perf_enabled_title",
+			"description": "pd2_perf_enabled_desc",
+			"callback": "cb_pd2_perf_enabled",
+			"value": "enabled",
+			"default_value": true
+		},
+		{
+			"type": "multiple_choice",
+			"id": "pd2_perf_item_preset_index",
+			"title": "pd2_perf_preset_index_title",
+			"description": "pd2_perf_preset_index_desc",
+			"callback": "cb_pd2_perf_preset_index",
+			"items": [
+				"pd2_perf_preset_balanced",
+				"pd2_perf_preset_high",
+				"pd2_perf_preset_ultra",
+				"pd2_perf_preset_potato",
+				"pd2_perf_preset_custom"
+			],
+			"value": "preset_index",
+			"default_value": 2
+		},
+		{
+			"type": "toggle",
+			"id": "pd2_perf_item_potato_mode",
+			"title": "pd2_perf_potato_mode_title",
+			"description": "pd2_perf_potato_mode_desc",
+			"callback": "cb_pd2_perf_potato_mode",
+			"value": "potato_mode",
+			"default_value": false
+		},
+		{
+			"type": "multiple_choice",
+			"id": "pd2_perf_item_language_choice",
+			"title": "pd2_perf_language_choice_title",
+			"description": "pd2_perf_language_choice_desc",
+			"callback": "cb_pd2_perf_language_choice",
+			"items": [
+				"pd2_perf_lang_auto",
+				"pd2_perf_lang_tr",
+				"pd2_perf_lang_en"
+			],
+			"value": "language_choice",
+			"default_value": 1
+		},
+		{
+			"type": "divider",
+			"id": "pd2_perf_div_corpses",
+			"size": 16
+		},
+		{
+			"type": "slider",
+			"id": "pd2_perf_item_corpse_limit",
+			"title": "pd2_perf_corpse_limit_title",
+			"description": "pd2_perf_corpse_limit_desc",
+			"callback": "cb_pd2_perf_corpse_limit",
+			"value": "corpse_limit",
+			"default_value": 4,
+			"min": 0,
+			"max": 16,
+			"step": 1
+		},
+		{
+			"type": "slider",
+			"id": "pd2_perf_item_corpse_cleanup_interval",
+			"title": "pd2_perf_corpse_cleanup_interval_title",
+			"description": "pd2_perf_corpse_cleanup_interval_desc",
+			"callback": "cb_pd2_perf_corpse_cleanup_interval",
+			"value": "corpse_cleanup_interval",
+			"default_value": 0.5,
+			"min": 0.1,
+			"max": 5.0,
+			"step": 0.1
+		},
+		{
+			"type": "toggle",
+			"id": "pd2_perf_item_stealth_safe_corpses",
+			"title": "pd2_perf_stealth_safe_corpses_title",
+			"description": "pd2_perf_stealth_safe_corpses_desc",
+			"callback": "cb_pd2_perf_stealth_safe_corpses",
+			"value": "stealth_safe_corpses",
+			"default_value": true
+		},
+		{
+			"type": "slider",
+			"id": "pd2_perf_item_shield_limit",
+			"title": "pd2_perf_shield_limit_title",
+			"description": "pd2_perf_shield_limit_desc",
+			"callback": "cb_pd2_perf_shield_limit",
+			"value": "shield_limit",
+			"default_value": 2,
+			"min": 0,
+			"max": 8,
+			"step": 1
+		},
+		{
+			"type": "divider",
+			"id": "pd2_perf_div_gpu",
+			"size": 16
+		},
+		{
+			"type": "toggle",
+			"id": "pd2_perf_item_disable_dof",
+			"title": "pd2_perf_disable_dof_title",
+			"description": "pd2_perf_disable_dof_desc",
+			"callback": "cb_pd2_perf_disable_dof",
+			"value": "disable_dof",
+			"default_value": true
+		},
+		{
+			"type": "toggle",
+			"id": "pd2_perf_item_disable_chromatic",
+			"title": "pd2_perf_disable_chromatic_title",
+			"description": "pd2_perf_disable_chromatic_desc",
+			"callback": "cb_pd2_perf_disable_chromatic",
+			"value": "disable_chromatic",
+			"default_value": true
+		},
+		{
+			"type": "toggle",
+			"id": "pd2_perf_item_disable_ao",
+			"title": "pd2_perf_disable_ao_title",
+			"description": "pd2_perf_disable_ao_desc",
+			"callback": "cb_pd2_perf_disable_ao",
+			"value": "disable_ao",
+			"default_value": true
+		},
+		{
+			"type": "toggle",
+			"id": "pd2_perf_item_disable_parallax",
+			"title": "pd2_perf_disable_parallax_title",
+			"description": "pd2_perf_disable_parallax_desc",
+			"callback": "cb_pd2_perf_disable_parallax",
+			"value": "disable_parallax",
+			"default_value": true
+		},
+		{
+			"type": "toggle",
+			"id": "pd2_perf_item_disable_aa",
+			"title": "pd2_perf_disable_aa_title",
+			"description": "pd2_perf_disable_aa_desc",
+			"callback": "cb_pd2_perf_disable_aa",
+			"value": "disable_aa",
+			"default_value": true
+		},
+		{
+			"type": "toggle",
+			"id": "pd2_perf_item_disable_color_grading",
+			"title": "pd2_perf_disable_color_grading_title",
+			"description": "pd2_perf_disable_color_grading_desc",
+			"callback": "cb_pd2_perf_disable_color_grading",
+			"value": "disable_color_grading",
+			"default_value": false
+		},
+		{
+			"type": "toggle",
+			"id": "pd2_perf_item_disable_bloom_flare",
+			"title": "pd2_perf_disable_bloom_flare_title",
+			"description": "pd2_perf_disable_bloom_flare_desc",
+			"callback": "cb_pd2_perf_disable_bloom_flare",
+			"value": "disable_bloom_flare",
+			"default_value": true
+		},
+		{
+			"type": "toggle",
+			"id": "pd2_perf_item_optimize_shadows_lights",
+			"title": "pd2_perf_optimize_shadows_lights_title",
+			"description": "pd2_perf_optimize_shadows_lights_desc",
+			"callback": "cb_pd2_perf_optimize_shadows_lights",
+			"value": "optimize_shadows_lights",
+			"default_value": true
+		},
+		{
+			"type": "divider",
+			"id": "pd2_perf_div_effects",
+			"size": 16
+		},
+		{
+			"type": "toggle",
+			"id": "pd2_perf_item_disable_shells",
+			"title": "pd2_perf_disable_shells_title",
+			"description": "pd2_perf_disable_shells_desc",
+			"callback": "cb_pd2_perf_disable_shells",
+			"value": "disable_shells",
+			"default_value": true
+		},
+		{
+			"type": "toggle",
+			"id": "pd2_perf_item_throttle_impacts",
+			"title": "pd2_perf_throttle_impacts_title",
+			"description": "pd2_perf_throttle_impacts_desc",
+			"callback": "cb_pd2_perf_throttle_impacts",
+			"value": "throttle_impacts",
+			"default_value": true
+		},
+		{
+			"type": "slider",
+			"id": "pd2_perf_item_impact_throttle_sec",
+			"title": "pd2_perf_impact_throttle_sec_title",
+			"description": "pd2_perf_impact_throttle_sec_desc",
+			"callback": "cb_pd2_perf_impact_throttle_sec",
+			"value": "impact_throttle_sec",
+			"default_value": 0.08,
+			"min": 0.0,
+			"max": 0.3,
+			"step": 0.01
+		},
+		{
+			"type": "toggle",
+			"id": "pd2_perf_item_disable_blood_decals",
+			"title": "pd2_perf_disable_blood_decals_title",
+			"description": "pd2_perf_disable_blood_decals_desc",
+			"callback": "cb_pd2_perf_disable_blood_decals",
+			"value": "disable_blood_decals",
+			"default_value": false
+		},
+		{
+			"type": "toggle",
+			"id": "pd2_perf_item_reduce_particles",
+			"title": "pd2_perf_reduce_particles_title",
+			"description": "pd2_perf_reduce_particles_desc",
+			"callback": "cb_pd2_perf_reduce_particles",
+			"value": "reduce_particles",
+			"default_value": true
+		},
+		{
+			"type": "slider",
+			"id": "pd2_perf_item_particle_throttle_sec",
+			"title": "pd2_perf_particle_throttle_sec_title",
+			"description": "pd2_perf_particle_throttle_sec_desc",
+			"callback": "cb_pd2_perf_particle_throttle_sec",
+			"value": "particle_throttle_sec",
+			"default_value": 0.03,
+			"min": 0.0,
+			"max": 0.25,
+			"step": 0.01
+		},
+		{
+			"type": "divider",
+			"id": "pd2_perf_div_memory",
+			"size": 16
+		},
+		{
+			"type": "toggle",
+			"id": "pd2_perf_item_incremental_gc",
+			"title": "pd2_perf_incremental_gc_title",
+			"description": "pd2_perf_incremental_gc_desc",
+			"callback": "cb_pd2_perf_incremental_gc",
+			"value": "incremental_gc",
+			"default_value": true
+		},
+		{
+			"type": "slider",
+			"id": "pd2_perf_item_gc_step_interval",
+			"title": "pd2_perf_gc_step_interval_title",
+			"description": "pd2_perf_gc_step_interval_desc",
+			"callback": "cb_pd2_perf_gc_step_interval",
+			"value": "gc_step_interval",
+			"default_value": 5.0,
+			"min": 1.0,
+			"max": 15.0,
+			"step": 0.5
+		},
+		{
+			"type": "divider",
+			"id": "pd2_perf_div_reset",
+			"size": 12
+		},
+		{
+			"type": "button",
+			"id": "pd2_perf_item_reset_defaults",
+			"title": "pd2_perf_reset_defaults_title",
+			"description": "pd2_perf_reset_defaults_desc",
+			"callback": "cb_pd2_perf_reset_defaults"
+		}
+	]
+}

@@ -1,0 +1,48 @@
+{
+	"name": "PD2 Performance Boost",
+	"description": "Client-side 64-bit GPU, CPU & memory FPS optimizer for PAYDAY 2 with in-game Mod Options menu, stealth-safe corpse limits, particle culling, and Potato Mode.",
+	"author": "Antigravity Swarm",
+	"version": "2.0.0",
+	"blt_version": 2,
+	"hooks": [
+		{
+			"hook_id": "lib/managers/menumanager",
+			"script_path": "lua/menu.lua"
+		},
+		{
+			"hook_id": "core/lib/managers/coreenvironmentcontrollermanager",
+			"script_path": "lua/env_optimizer.lua"
+		},
+		{
+			"hook_id": "core/lib/managers/viewport/coreviewportmanager",
+			"script_path": "lua/render_optimizer.lua"
+		},
+		{
+			"hook_id": "lib/managers/enemymanager",
+			"script_path": "lua/corpse_optimizer.lua"
+		},
+		{
+			"hook_id": "lib/managers/gameplaycentralmanager",
+			"script_path": "lua/effects_optimizer.lua"
+		},
+		{
+			"hook_id": "lib/units/weapons/newraycastweaponbase",
+			"script_path": "lua/effects_optimizer.lua"
+		},
+		{
+			"hook_id": "lib/setups/gamesetup",
+			"script_path": "lua/world_optimizer.lua"
+		}
+	],
+	"keybinds": [
+		{
+			"keybind_id": "pd2_perf_boost_cycle_preset",
+			"name": "Cycle Performance Preset",
+			"description": "Switch live between Balanced, High Performance, Ultra FPS, and Potato Mode presets.",
+			"script_path": "lua/keybind_cycle_preset.lua",
+			"run_in_menu": true,
+			"run_in_game": true,
+			"localized": false
+		}
+	]
+}
